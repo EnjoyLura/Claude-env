@@ -8,6 +8,7 @@
 
 [Claude防封号知识学习](https://claudeasy.com/)（非必看）
 [B站学习视频](https://www.bilibili.com/video/BV1zAnG6HEXF/?share_source=copy_web&vd_source=b0dfa98ef68bed98d143f4f71206b7e0)（非必看）
+[Claude环境skill作者的教程](https://api.dpccgaming.xyz/guardian/tutorial)（非必看，我就没看）
 
 
 ### 1.1 Clash Verge Rev
@@ -191,6 +192,8 @@
 注册绝大多数是不会弹KYC的，如果你触发了，那就是环境没弄好。
 
 ### 6.2 订阅
+
+如果是安卓或苹果手机订阅，手机环境也是要设置的，但是我没有实操过，了解到的可能有时区、把电话卡、手机clash和电脑IP、出口一致……具体的可以自行搜索[相关教程](https://api.dpccgaming.xyz/guardian/tutorial?article=%E6%89%8B%E6%9C%BA%E7%AB%AF%E9%98%B2%E5%B0%81%E8%A6%81%E7%82%B9)
 
 1. 套谷歌支付或苹果礼品卡支付，或代充，我是用的代充。
 
