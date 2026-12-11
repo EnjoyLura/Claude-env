@@ -8,7 +8,7 @@
 
 [Claude防封号知识学习](https://claudeasy.com/)（非必看）
 [B站学习视频](https://www.bilibili.com/video/BV1zAnG6HEXF/?share_source=copy_web&vd_source=b0dfa98ef68bed98d143f4f71206b7e0)（非必看）
-[Claude环境skill作者的教程](https://api.dpccgaming.xyz/guardian/tutorial)（非必看，我就没看）
+[Claude环境skill作者的教程](https://api.dpccgaming.xyz/guardian/tutorial)（非必看，我没看）
 
 
 ### 1.1 Clash Verge Rev
@@ -131,6 +131,7 @@
 ### 3.3 断线保护（AI会根据skill帮你弄好）
 
 **正常时按规则联网，代理核心停了就会自动断网，重新打开代理后恢复。** Clash 负责分流，防火墙负责拦住绕过核心的连接。
+[Claude的一些域名分流规则大全](https://ip.net.coffee/claude/site.html)
 
 让 AI 按这台电脑的实际路径和网卡配置：
 
