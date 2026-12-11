@@ -34,8 +34,8 @@
 
 | 检测网站 | 看什么 |
 |---|---|
-| [Net.Coffee · Claude 检测](https://ip.net.coffee/claude/) | Claude 和 Cloudflare 的出口、能不能连上、IP 属性，还有 DNS、WebRTC 几项 |
-| [IPPure · Claude 环境检测](https://ippure.com/claude) | 交叉对一下 Claude 相关域名的出口和浏览器环境 |
+| [Net.Coffee · Claude 检测](https://ip.net.coffee/claude/) | Claude 和 Cloudflare 的出口、IP 属性，还有 DNS、WebRTC 几项、纯净度最好80分以上，我的是76分 |
+| [IPPure · Claude 环境检测](https://ippure.com/claude) | 交叉对一下 Claude 相关域名的出口和浏览器环境，越纯净越好，尽量小于20 |
 | [IPFinal](https://ipfinal.com/) | IP 信息、各个网站分别走哪条出口、有没有泄露 |
 
 几个网站对着看，别只信一个分数。重点看 IP 地区、纯净度、是否是家宽或机房、DNS是否泄露、WebRTC是否泄露、风险，显示家宽最好，显示机房如果纯净度较高风险低也是可以用的。完整的检查项在 [5.2](#52-检查项与判断标准)。
